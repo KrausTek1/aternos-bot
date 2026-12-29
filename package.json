@@ -1,13 +1,25 @@
-
 {
-  «name»: «aternos-bot»,
-  «version»: «1.0.0»,
-  «main»: «index.js»,
-  «scripts»: {
-    «start»: «node index.js»
+  "name": "aternos-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  «dependencies»: {
-    «mineflayer»: «^4.20.1»,
-    «express»: «^4.19.2»
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KrausTek1/aternos-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KrausTek1/aternos-bot/issues"
+  },
+  "homepage": "https://github.com/KrausTek1/aternos-bot#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mineflayer": "^4.39.1"
   }
 }
